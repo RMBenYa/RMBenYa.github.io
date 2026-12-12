@@ -1,7 +1,7 @@
-# Réussir en Maths collège
+# Réussir en Maths collège avec Monsieur BENTAHAR
 
-Application de soutien scolaire en mathématiques (6e à 3e) : cours, exercices, QCM Automatismes, évaluations et Espace prof.
+Application de soutien scolaire en mathématiques (6e à 3e).
 
 Ouvrir : https://rmbenya.github.io
 
-Fonctionne sans compte et hors ligne après la première ouverture (ajouter à l'écran d'accueil).
+Accès réservé aux élèves de Monsieur BENTAHAR : chaque élève entre le code d'accès personnel donné par son professeur.
